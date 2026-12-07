@@ -13,6 +13,42 @@ AI Travel Planner is a travel-planning application that helps users create itine
 
 This policy explains the information the application processes, how it is used, where it is stored, and which third-party services are involved.
 
+## Account and Data Deletion
+
+AI Travel Planner allows users to permanently delete their accounts and associated data directly from the application.
+
+### How to Delete Your Account
+
+1. Open the AI Travel Planner application.
+2. Sign in to your account.
+3. Open the Profile screen.
+4. Select **Delete Account**.
+5. Review the confirmation message and confirm the deletion.
+
+The deletion request is sent to the application server. After successful deletion, the application signs the user out and clears saved trips and saved places from the device.
+
+### Data Deleted
+
+The account-deletion process removes the following server-side data:
+
+- Account email and profile information.
+- Authentication codes and security records.
+- Server-side sessions.
+- Daily chatbot usage records.
+- Chat reports.
+
+The application also removes the locally stored authentication token, saved trips, and saved places.
+
+### Data Retention
+
+The application does not intentionally retain the account records listed above after successful deletion. Data previously transmitted to third-party providers may remain subject to their respective retention and deletion policies.
+
+### Need Help?
+
+If you cannot access your account or need assistance with deletion, contact:
+
+**Email:** noursnta23@gmail.com
+
 ## 2. Information We Process
 
 Depending on the features you use, the application may process:
