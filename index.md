@@ -9,7 +9,7 @@ title: AI Travel Planner - Privacy Policy
 
 ## 1. Introduction
 
-AI Travel Planner is a travel-planning application that helps users create itineraries, discover places, save trips, and receive AI-generated travel suggestions.
+AI Travel Planner is a travel-planning application developed and operated by Nour studio. It helps users create itineraries, discover places, save trips, and receive AI-generated travel suggestions.
 
 This policy explains the information the application processes, how it is used, where it is stored, and which third-party services are involved.
 
@@ -163,6 +163,10 @@ This policy may be updated when application features, data practices, or third-p
 
 ## 12. Contact
 
-For privacy-related questions, contact:
+For privacy-related questions, contact the developer:
+
+**Developer:** Nour studio
+
+**App Name:** AI Travel Planner
 
 **Email:** noursnta23@gmail.com
