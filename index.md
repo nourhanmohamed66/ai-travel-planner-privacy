@@ -3,170 +3,163 @@ layout: default
 title: AI Travel Planner - Privacy Policy
 ---
 
+## Account and Data Deletion
+
+You can request permanent account deletion in either of these ways:
+
+**From the mobile application:**
+1. Sign in to AI Travel Planner.
+2. Open the Profile screen.
+3. Select **Delete Account**.
+4. Review the confirmation message and confirm.
+
+After successful deletion, the server-side account data is deleted, and the application clears the local authentication token, saved trips, and saved places from the device.
+
+**From the public web page:**
+
+You can also use the [Account Deletion Page](https://cloudflare-worker.noursnta23.workers.dev/delete-account). Complete the email verification process to request deletion.
+
+The web page deletes server-side account data but cannot access local application storage. Saved trips and saved places on your device may remain until you remove them in the application or clear its local data.
+
+For deletion assistance, contact **noursnta23@gmail.com**.
+
+---
+
 # AI Travel Planner – Privacy Policy
 
-**Last updated: December 7, 2026**
+**Last updated: December 23, 2026**
 
 ## 1. Introduction
 
-AI Travel Planner is a travel-planning application developed and operated by Nour studio. It helps users create itineraries, discover places, save trips, and receive AI-generated travel suggestions.
+AI Travel Planner is a travel-planning application that helps users explore destinations, discover places, create itineraries, save trips, and receive AI-generated travel suggestions.
 
-This policy explains the information the application processes, how it is used, where it is stored, and which third-party services are involved.
-
-## Account and Data Deletion
-
-AI Travel Planner allows users to permanently delete their accounts and associated data directly from the application.
-
-### How to Delete Your Account
-
-1. Open the AI Travel Planner application.
-2. Sign in to your account.
-3. Open the Profile screen.
-4. Select **Delete Account**.
-5. Review the confirmation message and confirm the deletion.
-
-The deletion request is sent to the application server. After successful deletion, the application signs the user out and clears saved trips and saved places from the device.
-
-### Data Deleted
-
-The account-deletion process removes the following server-side data:
-
-- Account email and profile information.
-- Authentication codes and security records.
-- Server-side sessions.
-- Daily chatbot usage records.
-- Chat reports.
-
-The application also removes the locally stored authentication token, saved trips, and saved places.
-
-### Data Retention
-
-The application does not intentionally retain the account records listed above after successful deletion. Data previously transmitted to third-party providers may remain subject to their respective retention and deletion policies.
-
-### Need Help?
-
-If you cannot access your account or need assistance with deletion, contact:
-
-**Email:** noursnta23@gmail.com
+This Privacy Policy explains what information the application processes, how it is used, where it is stored, and which third-party services are involved.
 
 ## 2. Information We Process
 
 Depending on the features you use, the application may process:
 
-- **Account information:** Email address used for account verification and authentication.
-- **Profile information:** Full name, age (optional), occupation, and country when provided by the user.
-- **Authentication information:** One-time verification-code hashes, authentication security state, and hashed session tokens.
-- **Travel information:** Destination, trip duration, budget, interests, preferred language, and information submitted to generate itineraries.
-- **Saved information:** Saved trips and places, including place names, coordinates, destination, trip identifier, day, and save date.
-- **Chat messages:** Messages submitted to the AI travel assistant and the responses it generates.
-- **Chat reports:** When a user reports an AI answer, the reported answer and selected reason are stored to support review and service improvement.
-- **Usage information:** Email address, usage date, and daily chatbot message count, used to enforce the daily message limit.
-- **Language preference:** The user's selected application language.
+- **Account information:** Your email address, used for account verification and authentication.
+- **Profile information:** Your full name, age (optional), occupation, and country, if provided.
+- **Authentication information:** Hashed one-time verification codes, authentication security records, and hashed session tokens.
+- **Travel information:** Destinations, trip duration, budget, interests, preferred language, and other details submitted when creating travel plans.
+- **Saved information:** Saved trips and places, including place names, coordinates, destinations, trip identifiers, and related details.
+- **Chat messages:** Messages you send to the AI travel assistant and the responses it generates. Relevant recent conversation context may also be processed to generate a response.
+- **Chat reports:** If you report an AI answer, the reported answer, selected reason, and associated account email are stored for review.
+- **Usage information:** Account email, usage date, and daily chatbot message count, used to enforce daily usage limits.
+- **Language preference:** Your selected application language.
 
-The application does not currently request or store payment card numbers or CVV security codes.
+The application does not currently process payment card numbers or CVV security codes.
 
 ## 3. How We Use Information
 
-We use this information to:
+Information is processed to:
 
-- Verify users and provide account access.
-- Maintain authenticated sessions and protect account access.
+- Verify your identity and provide account access.
+- Maintain authenticated sessions and protect accounts.
 - Create travel itineraries based on submitted trip details.
-- Search for points of interest based on destinations and interests.
-- Generate AI-powered travel answers.
-- Save and display trips and places on the user's device.
-- Store profile details provided by the user.
-- Enforce the daily chatbot message limit.
+- Search for destinations and points of interest.
+- Generate AI-powered travel responses.
+- Save and display trips and places on your device.
+- Maintain profile information you choose to provide.
+- Enforce daily chatbot usage limits.
 - Review reported AI answers.
-- Provide application features and respond to technical errors.
+- Maintain and troubleshoot application functionality.
 
-## 4. AI Chatbot and Third-Party Services
+## 4. AI Processing and Third-Party Services
 
-Chatbot messages are sent to the Groq API for AI processing. The chatbot currently uses the `openai/gpt-oss-20b` model. The message submitted by the user is transmitted to Groq to generate a response.
+The AI travel assistant uses the Groq API with the `openai/gpt-oss-20b` model.
 
-The application also uses:
+When you use the chatbot, your submitted message and relevant recent conversation context are transmitted to Groq for processing and response generation. Avoid submitting passwords, payment details, or other sensitive personal information in chatbot messages.
 
-- **Geoapify:** Receives destination coordinates and selected place categories to find nearby points of interest.
-- **OpenStreetMap Nominatim:** Receives destination search text to find destination coordinates.
-- **Brevo email delivery:** Processes the email address and verification message needed to deliver login codes.
+The application also uses the following external services:
 
-These providers process information according to their own terms and privacy policies. Their data-retention practices are governed by their respective policies.
+- **Geoapify:** Destination text is sent to Geoapify to identify destination coordinates. Coordinates and selected place categories are then used for place discovery.
+- **Brevo:** Your email address and verification message, including the one-time login code, are sent to Brevo to deliver authentication emails.
+- **OpenStreetMap:** Map tiles may be requested from OpenStreetMap services to display maps. These requests may expose your IP address, requested map tiles, and standard technical request information to the map service.
+- **unpkg:** The application may load map-related web resources from the unpkg content delivery network.
+
+These providers operate under their own terms and privacy policies. Their data handling, retention, and deletion practices are governed by their respective policies. The application does not control their independent data-retention practices.
 
 ## 5. Local Storage and Server Storage
 
-**Stored locally on the device:**
+**Stored locally on your device:**
 
 - Saved trips and saved places.
-- The selected application language.
-- The authentication token, stored using Expo SecureStore.
+- Your selected application language.
+- Your authentication token, stored using Expo SecureStore.
+
+Saved travel information is associated with the signed-in account on the device.
 
 **Stored on the application server:**
 
 - Account email addresses.
-- User profile information submitted through the profile screen.
-- Hashed verification codes and authentication security information.
-- Hashed session tokens and their associated email addresses.
+- Profile information you submit.
+- Hashed verification codes and authentication security records.
+- Hashed session tokens and associated account information.
 - Daily chatbot usage records.
-- Chat reports containing the reported answer and the selected reason.
+- Chat reports, including the reported answer, selected reason, and associated account email.
 
-The server stores verification-code hashes rather than the original codes. Session tokens are hashed before being stored.
+Verification codes and session tokens are stored as hashes rather than as their original values.
 
-Ordinary chatbot messages and generated answers are handled to produce the response and are not stored as persistent chat history by the inspected application code. However, an answer submitted through the report feature is stored with its report reason.
+Ordinary chatbot messages and generated responses are processed to provide the service but are not stored as persistent chat history by the application server code. If you submit a chat report, the reported answer and reason are stored with the associated account email.
 
-The server processes submitted trip and place-search requests to generate results. The inspected routes do not implement persistent server-side storage of submitted trip requests or generated itineraries.
+Submitted trip and place-search requests are processed to generate results. The application server does not implement persistent storage of submitted trip requests or generated itineraries.
 
-## 6. Device Permissions
+## 6. Device Permissions and Location
 
-The inspected application source does not currently call device-location APIs or request GPS coordinates through Expo Location.
+The application does not currently request access to your device's GPS location.
 
-The application uses destination coordinates returned by its place-search services to display places and map information.
+Destination information and coordinates obtained through destination searches are used to find and display relevant places. This does not require access to your device's precise GPS location.
 
-## 7. Analytics
+## 7. Analytics and Payments
 
-The inspected application dependencies and configuration did not identify a dedicated analytics or crash-reporting service.
+The current application dependencies and configuration do not identify a dedicated analytics or crash-reporting service.
+
+The application does not currently provide payment processing or collect payment card numbers or CVV security codes.
 
 ## 8. Data Security
 
-The application uses:
+The application uses security measures including:
 
-- Email verification codes to authenticate users.
+- Email verification for account authentication.
 - Hashed verification codes and session tokens in server storage.
 - Expo SecureStore for local authentication-token storage.
-- Server-side authentication checks for protected endpoints.
-- Account-level access checks for protected user data.
+- Authentication and session checks for protected server endpoints.
+- Account-level access checks for protected user information.
 
-No method of electronic storage or transmission can be guaranteed to be completely secure.
+These measures are intended to protect your information. However, no method of electronic storage or transmission can be guaranteed to be completely secure.
 
-## 9. Data Retention and User Controls
+## 9. Data Retention and Your Choices
 
-Users can edit the profile information they provide through the profile screen.
+You can edit profile information through the application and remove saved trips and places using the available application controls.
 
-Saved trips and saved places are stored locally on the device and can be removed through the application's available controls.
+Logging out removes the authentication token from your device. It does not automatically delete saved trips, saved places, or your language preference.
 
-Logging out removes the authentication token from the device. It does not delete saved trips, saved places, or the language preference.
+**Account deletion through the mobile application:**
 
-Users can request account deletion through the application. The account-deletion endpoint removes the account's authentication codes, authentication security records, daily chatbot usage records, chat reports, profile information, and server-side sessions.
+When account deletion succeeds, the server removes the account's authentication codes, authentication security records, daily chatbot usage records, chat reports, profile information, and server-side sessions. The mobile application also removes the local authentication token and clears saved trips and saved places from the device. Your selected language preference is not cleared.
 
-The application also clears saved trips and saved places from the device when account deletion completes successfully.
+**Account deletion through the public web page:**
 
-Information transmitted to third-party providers is subject to those providers' own retention and deletion practices.
+You can also request account deletion through the public account-deletion page. This process deletes the associated server-side account data after successful verification. Because the web page cannot access your device's application storage, saved trips and saved places stored locally on your device may remain until you remove them from the application or clear its local data.
 
-## 10. Payments
+Information already transmitted to third-party providers may remain subject to their own retention and deletion policies.
 
-The application does not currently provide payment processing and does not collect payment card numbers or CVV security codes.
+## 10. Children's Privacy
 
-If payment functionality is introduced in the future, it should use an appropriate payment provider and tokenization rather than storing raw card details in the application's database.
+AI Travel Planner is not specifically directed at children. If you believe a child has provided personal information through the application, please contact the developer so the matter can be reviewed.
 
 ## 11. Changes to This Policy
 
-This policy may be updated when application features, data practices, or third-party services change. The latest version should be made available through the application's official privacy-policy location.
+This policy may be updated when application features, data practices, or third-party services change. The latest version will be made available through the application's official privacy-policy location.
 
 ## 12. Contact
 
-For privacy-related questions, contact the developer:
-
 **Developer:** Nour studio
 
-**App Name:** AI Travel Planner
+**Application:** AI Travel Planner
+
+For privacy-related questions, contact:
 
 **Email:** noursnta23@gmail.com
