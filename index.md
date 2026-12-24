@@ -91,7 +91,7 @@ These providers operate under their own terms and privacy policies. Their data h
 
 Saved travel information is associated with the signed-in account on the device.
 
-**Stored on the application server:**
+**Stored on the application server (hosted on Cloudflare Workers and Cloudflare D1):**
 
 - Account email addresses.
 - Profile information you submit.
